@@ -1,0 +1,4 @@
+Turning the gathered requirements into Use Cases will allow for a more in-depth understanding of what the requirements mean and how they might cause classes to interact.
+
+* Take out book - Checks if a user can take out another book and then lets the user take an available book from the system, changing the books status to unavailable and adding the book to books the user has taken out.
+* Return book - Checks how long the user has had the book taken out for, then lets them return it. If the book was out for longer than allowed or is damaged, the appropriate fees are charged and the user is flagged.
