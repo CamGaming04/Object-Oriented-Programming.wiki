@@ -1,6 +1,6 @@
 The first step in creating a system like this is requirement capture. I need to know what features and needs I need to create and meet, as well as the priority of them. Capturing both functional and non-functional requirements will be very useful.
 
-Functional requirements will include:
+# Functional Requirements:
 * Take out a book
 * Return a book
 * Check book availability
@@ -14,7 +14,7 @@ Functional requirements will include:
 * Charge users for overdue books
 * Ban users for system misuser
 
-Non-Functional requirements will include:
+# Non-Functional Requirements:
 * Fast response time
 * Easy to access and use
 * Safe to use and good account security
