@@ -3,4 +3,5 @@
 
 E-Sticker Number: 2928388
 
-Please mark using Guidelines: [SpLD Marking Guidelines](https://www.bucks.ac.uk/sites/default/files/2021-03/reasonable_adjustments_for_disabled_students.pdf)
+Please mark using Guidelines:[Reasonable adjustment SpLD marking and feedback guidance review 2025 doc v.1.0.pdf](https://github.com/user-attachments/files/25213394/Reasonable.adjustment.SpLD.marking.and.feedback.guidance.review.2025.doc.v.1.0.pdf)
+ 
