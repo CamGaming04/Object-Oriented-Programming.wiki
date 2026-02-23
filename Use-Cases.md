@@ -20,15 +20,15 @@ Log In:
 3-1. System checks input Password matches the Password of the Account they inputted, and if it does, logs the User in
 
 Create Account:
-1.
-1-1. System asks User to input their Forename
-2. User inputs their Forename
-2-1. System stores Forename and asks user to input their Surname
-3. User inputs their Surname
-3-1. System stores Surname and asks user to input their Password
-4. User inputs their Password
-4-1. System stores Password and creates a User using this information
+1
+1-1 System asks User to input their Forename
+2 User inputs their Forename
+2-1 System stores Forename and asks user to input their Surname
+3 User inputs their Surname
+3-1 System stores Surname and asks user to input their Password
+4 User inputs their Password
+4-1 System stores Password and creates a User using this information
 
 Take Out Book:
-1.
-1-1.
+1
+1-1
