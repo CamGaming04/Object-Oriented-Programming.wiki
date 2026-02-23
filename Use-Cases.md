@@ -11,14 +11,14 @@ Turning the gathered requirements into Use Cases will allow for a more in-depth 
 * Log Out - Logs the user out so their account can no longer be accessed or updated, and allows for a new user to Log In.
 
 # Use Case Descriptions:
-Log In:
+## Log In:
 * 1
 * 1-1 System asks the User to input their Account Name
 * 2 User inputs their Account Name
 * 2-1 System checks input Account Name against all Users and if it is, asks User to input their Password
 * 3 User inputs their Password
 * 3-1 System checks input Password matches the Password of the Account they inputted, and if it does, logs the User in
-Create Account:
+## Create Account:
 * 1
 * 1-1 System asks User to input their Forename
 * 2 User inputs their Forename
@@ -27,6 +27,6 @@ Create Account:
 * 3-1 System stores Surname and asks user to input their Password
 * 4 User inputs their Password
 * 4-1 System stores Password and creates a User using this information
-Take Out Book:
+## Take Out Book:
 * 1
 * 1-1
