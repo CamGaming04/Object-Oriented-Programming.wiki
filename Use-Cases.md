@@ -30,3 +30,7 @@ Turning the gathered requirements into Use Cases will allow for a more in-depth 
 ## Take Out Book:
 * 
 * 
+# Use Case Diagrams
+## Log In:
+## Create Account:
+## Take Out Book:
