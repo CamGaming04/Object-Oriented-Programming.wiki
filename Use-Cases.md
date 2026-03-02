@@ -30,7 +30,6 @@ Turning the gathered requirements into Use Cases will allow for a more in-depth 
 ## Take Out Book:
 * 
 * 
-# Use Case Diagrams
-## Log In:
-## Create Account:
-## Take Out Book:
+# Use Case Diagram
+<img width="601" height="287" alt="Library System Use Case" src="https://github.com/user-attachments/assets/26e4ffcc-f840-43cc-85d8-8246d3d14a88" />
+
