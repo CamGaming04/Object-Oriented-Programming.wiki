@@ -18,26 +18,26 @@ ELSE
 ## Overdue Charges
 # General
 ## Create User
-INT location
+ INT location
 
-STR forename
+ STR forename
 
-STR surname
+ STR surname
 
-STR password
+ STR password
 
-COUT "Enter Forname"
+ COUT "Enter Forname"
 
-CIN forename
+ CIN forename
 
-COUT "Enter Surname"
+ COUT "Enter Surname"
 
-CIN surname
+ CIN surname
 
-COUT "Enter Password"
+ COUT "Enter Password"
 
-CIN password
+ CIN password
 
-user@location->LogIn(accountName, password, userID)
+ user@location->LogIn(accountName, password, userID)
 
-location += 1
+ location += 1
