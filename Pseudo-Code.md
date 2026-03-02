@@ -17,14 +17,25 @@ ELSE
 # General
 ## Create User
 INT location
+
 STR forename
+
 STR surname
+
 STR password
+
 COUT "Enter Forname"
+
 CIN forename
+
 COUT "Enter Surname"
+
 CIN surname
+
 COUT "Enter Password"
+
 CIN password
+
 user@location->LogIn(accountName, password, userID)
+
 location += 1
