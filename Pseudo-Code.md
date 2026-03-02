@@ -1,6 +1,7 @@
 # User
 ## Log In
 IF inputAccountName = AccountName AND inputPassword = Password
+
    CALLOUT "User UserID is logged in"
 ELSE
    CALLOUT "Account Name or Password input incorrectly"
