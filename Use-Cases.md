@@ -29,7 +29,15 @@ Turning the gathered requirements into Use Cases will allow for a more in-depth 
 * System stores Password and creates a User using this information
 ## Take Out Book:
 * 
+* System asks User what book they are searching for
+* User inputs book title, author or genre
+* System shows all books that match or include the input
+* User chooses the book
+* System checks book is available
 * 
+* System checks that User can take out another book and asks user to input their account details
+* User inputs account details
+* System lets User take out book, informing them how long they have the book for and stores relevant information in the System
 # Use Case Diagram
 <img width="601" height="287" alt="Library System Use Case" src="https://github.com/user-attachments/assets/26e4ffcc-f840-43cc-85d8-8246d3d14a88" />
 
