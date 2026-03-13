@@ -10,9 +10,8 @@ The first step in creating a system like this is requirement capture. I need to 
 * A max amount of books taken out per user
 * Admins can remove or add books to the library
 * Admins can change the access level of accounts
-* Only Library Manager can remove access from Librarians
 * Charge users for overdue books
-* Ban users for system misuser
+* Ban users for system misuse
 
 # Non-Functional Requirements:
 * Fast response time
