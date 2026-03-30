@@ -1,10 +1,12 @@
 # Issues:
 As I have been constructing and implementing various functions and changes into my code, I have run into some issues. They have varied in scale and magnitude, with some just needing to be fixed and others needing an entire rework of that part of the code.
-## Issue 1
+## Code wouldn't run (Multiple definitions error)
+I was having many problems with my code running that I was struggling to fix. I decided to keep working on my code initially without fixing the issue, which luckily didn't cause too many problems down the line. I did a lot of research but couldn't find out why this was happening and I was also unsuccessful through multiple hours of bug fixing.
 ## Issue 2
 ## Issue 3
 # Solutions:
 Alongside these issues, I have made many solutions to solve them. They have also had variance in their scale, with some being very simple and others requiring much more work.
-## Issue 1
+## Code wouldn't run (Multiple definitions error)
+This problem wasn't something that I was able to figure out on my own, and I only solved it with the help of Luke and Ollie. It was a very simple problem that I had completely overlooked, and probably would have never figured out without their help. I was having this issue due to my files referencing each other frequently and creating infinite loops, meaning that some things, such as User, Book and Library would stop working due to there being repeating/overlapping definitions. The fix was very simple, just requiring me to stop having these looping references and luckily only required minimal changes in my code. The biggest change that this fix caused was how I created the Library object library and Menu object menu. I now had to do it in Main and create unique pointers for these in Library.h and Menu.h. By doing this, I could pass through the pointers to library and menu to these locations, and allow for both to have access to them, without having to reference Main.cpp or each other, which would have created the issue again. This fix was a long and tedious task in its entirety, as it seemed like a never ending problem, but was thankfully very simple and has allowed for me to not make this problem again and be able to see ways around ever having to do this again.
 ## Issue 2
 ## Issue 3
